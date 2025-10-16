@@ -1,5 +1,4 @@
-<<<<<<< HEAD
-<<<<<<< HEAD
+
 # LibraryJDBCProject (Console)
 
 ## What's included
